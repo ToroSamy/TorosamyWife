@@ -1,0 +1,18 @@
+name: 龙猫
+owner-name: yweiyang
+value: ewogICJ0aW1lc3RhbXAiIDogMTc2MDQ2OTA4MTMyNywKICAicHJvZmlsZUlkIiA6ICI3MjkxMTQ2NWM1Nzk0Y2I1OTE2NTRiZDk3ODBiYmQxMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ5d2VpeWFuZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85Y2M3MzhiYjVhODdiZTIxYjI4MTFkNDMxNjY5ZDg1MmM1YjU1NDU3MjlmOThmNDViYWI2NTQ3MzU2YzA2ODNlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+signature: Bf3eo70ZUVUNPVk6SHbQBL3Ge3BXRqFkgAUj56M8HOuIuC6S8+k/9DvjXV7QcjTFNc4P0bOz+fqu2Vd/smzCfmWUKzYk7GRCCne6KeD0AJcdedsO3OpAW6wo8CjWoQv3ErQ4Tj0e7zfKvoTHd4qeBdNtMgv8XZkJwBii6E/fetN5fNJ791g1eyJDsgqkqeGQDbNYRrQrmcVHCGwhCmUL4fVJ3A/pPpuACugUH1yIrCQZVZMK85HujNlDfYyOeJBZgeNxBRBwV3H6DB8dztdAGWPugSM3uN+AutdjRZGUvEdU1IR5HG5WBXuEgxucrRfUB/Lt3F33YMIcCG+2GU/lE6CsWdbryygHxIARbNNIa/1XwfO5TimuCMMJnhsGZqglQV0zconuhQ5FtU/68Vb9DWz/ayPBhLZ5Wo5c4jxJGpKUp+BbbDhtxm41jEniPyn/eDAUvG7twEcKF/d/R7BS8KvB1PWr8IGAqfrM8BHIZSNZFaw25x5m4tF8xnWA6wM0dHjMRB+qUcepT6hflmB1Gif7be5fg8WQRvQA8P+iYUoiDYNIuZF5MxmW3HBQXJHjOHJidi4LwNnT8s2ZFrmP/WasSwpfUWGGCW6IoHp+EVFCDHrzmi4zpUPQSKKNAJZ7jwayqfGJI3d/nYgPiXmFcS7vVqQ6tRWLdm1YR5ZlrAI=
+display-name: "&a卡哇伊龙猫酱"
+speak-gap-seconds: 40
+random-speak: true
+messages:
+  ciaolima:
+    message: "<aqua>卡哇伊龙猫酱: &eciaolima"
+    sound: "temp"
+    hover-seconds: 10
+    index: 0
+  kfc:
+    message: "<aqua>卡哇伊龙猫酱: &evivo 50"
+    sound: "temp"
+    hover-seconds: 10
+  

@@ -1,0 +1,10 @@
+disable-summon-world:
+  - lobby
+  - rpg
+  - plotworld
+  - world_the_end
+  - world_nether
+volume: 1
+pitch: 1
+teleport-distance: 8
+move-speed: 1
