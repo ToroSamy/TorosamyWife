@@ -1,9 +1,9 @@
 name: TorosamyWife
-version: '1.0-SNAPSHOT'
 main: net.torosamy.torosamyWife.TorosamyWife
-api-version: '1.13'
-authors: [ torosamy ]
-website: https://www.bitlie.net
+version: '${project.version}'
+author: '${plugin.yml.author}'
+website: '${plugin.yml.website}'
+api-version: '${plugin.yml.api}'
 depend:
   - TorosamyCore
   - LibsDisguises

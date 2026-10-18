@@ -1,5 +1,6 @@
 package net.torosamy.torosamyWife.commands;
 
+import net.minecraft.network.protocol.game.ClientboundSetEquipmentPacket;
 import net.torosamy.torosamyCore.utils.MessageUtil;
 import net.torosamy.torosamyWife.api.WifeAPI;
 import net.torosamy.torosamyWife.utils.ConfigUtil;
