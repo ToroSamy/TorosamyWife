@@ -6,5 +6,9 @@ disable-summon-world:
   - world_nether
 volume: 1
 pitch: 1
-teleport-distance: 8
+# 兜底距离：正常情况下老婆会自己走过来，只有拉开这么远（例如走丢/被卡住）才会直接传送
+teleport-distance: 16
+# 与主人保持的距离
+stop-distance: 3
+# 跟随速度，1 约等于每秒 5.6 格（玩家疾跑速度）
 move-speed: 1

@@ -15,12 +15,12 @@ import org.bukkit.event.player.PlayerTeleportEvent;
 public class DismissListener implements Listener {
     @EventHandler
     public void onJoin(PlayerJoinEvent event) {
-        WifeAPI.dismiss(event.getPlayer().getName());
+        WifeAPI.dismiss(event.getPlayer());
     }
 
     @EventHandler
     public void onLeave(PlayerQuitEvent event) {
-        WifeAPI.dismiss(event.getPlayer().getName());
+        WifeAPI.dismiss(event.getPlayer());
     }
 
     @EventHandler
@@ -29,30 +29,30 @@ public class DismissListener implements Listener {
         World fromWorld = event.getFrom().getWorld();
 
         if (fromWorld == null) {
-            WifeAPI.dismiss(player.getName());
+            WifeAPI.dismiss(player);
             return;
         }
         
         Location toLocation = event.getTo();
         
-        if (toLocation == null || toLocation.getWorld() == null) {
-            WifeAPI.dismiss(event.getPlayer().getName());
+        if (toLocation.getWorld() == null) {
+            WifeAPI.dismiss(player);
             return;
         }
         
         if (!fromWorld.getName().equals(toLocation.getWorld().getName())) {
-            WifeAPI.dismiss(event.getPlayer().getName());
+            WifeAPI.dismiss(player);
             return;
         }
     }
 
     @EventHandler
     public void onPlayerDeath(PlayerDeathEvent event) {
-        WifeAPI.dismiss(event.getEntity().getName());
+        WifeAPI.dismiss(event.getEntity());
     }
 
     @EventHandler
     public void onPlayerRespawn(PlayerRespawnEvent event) {
-        WifeAPI.dismiss(event.getPlayer().getName());
+        WifeAPI.dismiss(event.getPlayer());
     }
 }

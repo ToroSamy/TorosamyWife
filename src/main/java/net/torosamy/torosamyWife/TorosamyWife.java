@@ -2,6 +2,7 @@ package net.torosamy.torosamyWife;
 
 import net.torosamy.torosamyCore.utils.MessageUtil;
 import net.torosamy.torosamyWife.api.WifeAPI;
+import net.torosamy.torosamyWife.scheduler.FollowTask;
 import net.torosamy.torosamyWife.scheduler.SpeakTask;
 import net.torosamy.torosamyWife.utils.CommandUtil;
 import net.torosamy.torosamyWife.utils.ConfigUtil;
@@ -20,9 +21,11 @@ public final class TorosamyWife extends JavaPlugin {
         CommandUtil.registerCommand();
         WifeAPI.load();
         ListenerUtil.registerListener();
-        
-        new SpeakTask().runTaskTimerAsynchronously(this, 0L, 20L);
-        
+
+        new SpeakTask().runTaskTimer(this, 0L, 20L);
+
+        new FollowTask().runTaskTimer(this, 1L, 1L);
+
         Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&a插件 &eTorosamyWife &a成功开启喵~"));
     }
 

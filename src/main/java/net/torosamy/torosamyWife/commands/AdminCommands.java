@@ -1,10 +1,10 @@
 package net.torosamy.torosamyWife.commands;
 
-import net.minecraft.network.protocol.game.ClientboundSetEquipmentPacket;
+import net.kyori.adventure.key.Key;
+import net.kyori.adventure.sound.Sound;
 import net.torosamy.torosamyCore.utils.MessageUtil;
 import net.torosamy.torosamyWife.api.WifeAPI;
 import net.torosamy.torosamyWife.utils.ConfigUtil;
-import org.bukkit.SoundCategory;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.incendo.cloud.annotations.Argument;
@@ -27,17 +27,23 @@ public class AdminCommands {
     @Permission("torosamywife.admin.play")
     @CommandDescription("播放音效")
     public void playerSound(Player player, @Argument("sound") String soundName) {
-        player.playSound(player.getLocation(), soundName, SoundCategory.VOICE, 1, 1);
+        try {
+            player.playSound(
+                    Sound.sound(Key.key(soundName), Sound.Source.VOICE, 1.0F, 1.0F),
+                    player.getX(), player.getY(), player.getZ()
+            );
+        } catch (Exception exception) {
+            player.sendMessage(MessageUtil.format("&b[服务器娘]&c无效的音效: " + soundName));
+        }
     }
     
     @Command(value = "wifeadmin dismiss")
     @Permission("torosamywife.admin.dismiss")
     @CommandDescription("强制遣散所有Wife")
     public void dismiss(CommandSender sender) {
-        ConfigUtil.reloadConfig();
-        WifeAPI.load();
+        WifeAPI.dismissAll();
 
-        sender.sendMessage(MessageUtil.format(ConfigUtil.langConfig.reloadMessage));
+        sender.sendMessage(MessageUtil.format(ConfigUtil.langConfig.dismissSuccess));
     }
     
 }

@@ -16,7 +16,7 @@ public class PlayerCommands {
     @Permission("torosamywife.summon")
     @CommandDescription("召唤指定老婆")
     public void summon(Player player, @Argument("name") String wifeName) {
-        if (WifeAPI.isSummoned(player.getName())) {
+        if (WifeAPI.isSummoned(player)) {
             player.sendMessage(MessageUtil.format(player, ConfigUtil.langConfig.hasSummoned));
             return;
         }
@@ -54,7 +54,7 @@ public class PlayerCommands {
     @Permission("torosamywife.dismiss")
     @CommandDescription("遣散指定老婆")
     public void dismiss(Player player) {
-        if (!WifeAPI.dismiss(player.getName())) {
+        if (!WifeAPI.dismiss(player)) {
             player.sendMessage(MessageUtil.format(player, ConfigUtil.langConfig.dismissError));
             return;
         }
