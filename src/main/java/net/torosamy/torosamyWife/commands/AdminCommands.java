@@ -20,7 +20,7 @@ public class AdminCommands {
         ConfigUtil.reloadConfig();
         WifeAPI.load();
 
-        sender.sendMessage(MessageUtil.format(ConfigUtil.langConfig.reloadMessage));
+        sender.sendMessage(MessageUtil.component(ConfigUtil.langConfig.reloadMessage));
     }
     
     @Command(value = "wifeadmin play <sound>")
@@ -33,7 +33,7 @@ public class AdminCommands {
                     player.getX(), player.getY(), player.getZ()
             );
         } catch (Exception exception) {
-            player.sendMessage(MessageUtil.format("&b[服务器娘]&c无效的音效: " + soundName));
+            player.sendMessage(MessageUtil.component("&b[服务器娘]&c无效的音效: " + soundName));
         }
     }
     
@@ -43,7 +43,7 @@ public class AdminCommands {
     public void dismiss(CommandSender sender) {
         WifeAPI.dismissAll();
 
-        sender.sendMessage(MessageUtil.format(ConfigUtil.langConfig.dismissSuccess));
+        sender.sendMessage(MessageUtil.component(ConfigUtil.langConfig.dismissSuccess));
     }
     
 }

@@ -19,9 +19,9 @@ import java.util.UUID;
 
 
 public class WifeEntity {
-    public static final NamespacedKey OWNER_KEY = new NamespacedKey(TorosamyWife.instance, "owner");
+    public static final NamespacedKey OWNER_KEY = new NamespacedKey(TorosamyWife.getInstance(), "owner");
 
-    public static final NamespacedKey WIFE_KEY = new NamespacedKey(TorosamyWife.instance, "wife");
+    public static final NamespacedKey WIFE_KEY = new NamespacedKey(TorosamyWife.getInstance(), "wife");
 
     // 每个 tick 的期望位移（move-speed 为 1 时约等于每秒 5.6 格）
     private static final double BASE_STEP = 0.28D;
@@ -75,7 +75,7 @@ public class WifeEntity {
         try {
             mannequin = world.spawn(location, Mannequin.class);
         } catch (Throwable throwable) {
-            TorosamyWife.instance.getLogger().warning("无法生成人偶实体: " + throwable.getMessage());
+            TorosamyWife.getInstance().getLogger().warning("无法生成人偶实体: " + throwable.getMessage());
 
             return false;
         }

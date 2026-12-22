@@ -65,7 +65,7 @@ public class WifeAPI {
     public static void load() {
         stop();
 
-        for (ConfigurationSection it : TorosamyCoreAPI.getConfigs(TorosamyWife.instance, List.of("wives")).values()) {
+        for (ConfigurationSection it : TorosamyCoreAPI.getConfigs(TorosamyWife.getInstance(), List.of("wives")).values()) {
             WifeConfig wifeConfig = WifeConfig.generate(it);
 
             if (wifeConfig == null) {

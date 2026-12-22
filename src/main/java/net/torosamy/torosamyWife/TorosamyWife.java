@@ -11,7 +11,7 @@ import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class TorosamyWife extends JavaPlugin {
-    public static TorosamyWife instance;
+    private static TorosamyWife instance;
 
     @Override
     public void onEnable() {
@@ -26,16 +26,21 @@ public final class TorosamyWife extends JavaPlugin {
 
         new FollowTask().runTaskTimer(this, 1L, 1L);
 
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&a插件 &eTorosamyWife &a成功开启喵~"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&a插件 &eTorosamyWife &a成功开启喵~"));
     }
 
     @Override
     public void onDisable() {
+        instance = null;
         ConfigUtil.saveConfig();
         
         WifeAPI.stop();
 
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&c插件 &eTorosamyWife &c成功关闭喵~"));
-        Bukkit.getConsoleSender().sendMessage(MessageUtil.format("&b[服务器娘]&c作者 &eTorosamy|yweiyang"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&c插件 &eTorosamyWife &c成功关闭喵~"));
+        Bukkit.getConsoleSender().sendMessage(MessageUtil.component("&b[服务器娘]&c作者 &eTorosamy|yweiyang"));
+    }
+
+    public static TorosamyWife getInstance() {
+        return instance;
     }
 }

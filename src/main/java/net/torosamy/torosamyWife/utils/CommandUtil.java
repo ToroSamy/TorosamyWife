@@ -6,7 +6,7 @@ import net.torosamy.torosamyWife.commands.AdminCommands;
 import net.torosamy.torosamyWife.commands.PlayerCommands;
 
 public class CommandUtil {
-    private static final CommandManager commandManager = new CommandManager(TorosamyWife.instance);
+    private static final CommandManager commandManager = new CommandManager(TorosamyWife.getInstance());
 
     public static final AdminCommands ADMIN_COMMAND = new AdminCommands();
     public static final PlayerCommands PLAYER_COMMANDS = new PlayerCommands();

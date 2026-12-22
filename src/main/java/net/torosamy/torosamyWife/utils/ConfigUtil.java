@@ -18,8 +18,8 @@ public class ConfigUtil {
 
     public static void initConfig() {
         configs.clear();
-        configs.add(new Config(mainConfig, new ConfigFile(TorosamyWife.instance, "config.yml")));
-        configs.add(new Config(langConfig, new ConfigFile(TorosamyWife.instance, "lang.yml")));
+        configs.add(new Config(mainConfig, new ConfigFile(TorosamyWife.getInstance(), "config.yml")));
+        configs.add(new Config(langConfig, new ConfigFile(TorosamyWife.getInstance(), "lang.yml")));
     }
 
     public static void reloadConfig() {

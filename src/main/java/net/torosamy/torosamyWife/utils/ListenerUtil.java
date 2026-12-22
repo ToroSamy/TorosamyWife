@@ -6,6 +6,6 @@ import net.torosamy.torosamyWife.listener.DismissListener;
 
 public class ListenerUtil {
     public static void registerListener() {
-        TorosamyWife.instance.getServer().getPluginManager().registerEvents(new DismissListener(), TorosamyWife.instance);
+        TorosamyWife.getInstance().getServer().getPluginManager().registerEvents(new DismissListener(), TorosamyWife.getInstance());
     }
 }

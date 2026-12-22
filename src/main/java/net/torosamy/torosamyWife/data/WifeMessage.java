@@ -28,7 +28,7 @@ public class WifeMessage {
         Component component = MessageUtil.component(player, message);
 
         new SendActionBarTask(player, component, hoverSeconds).runTaskTimer(
-                TorosamyWife.instance, 10L, 20L
+                TorosamyWife.getInstance(), 10L, 20L
         );
 
         return true;
@@ -52,7 +52,7 @@ public class WifeMessage {
                     player.getX(), player.getY(), player.getZ()
             );
         } catch (Exception ignored) {
-            TorosamyWife.instance.getLogger().warning("无法播放音效: " + this.soundName);
+            TorosamyWife.getInstance().getLogger().warning("无法播放音效: " + this.soundName);
         }
     }
 }
